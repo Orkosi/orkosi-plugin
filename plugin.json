@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "orkosi",
+  "version": "1.0.0",
+  "description": "Work on a website's search, social posts, blog, ads and e-mail, and build, host and run web apps on Orkosi: the Orkosi MCP server and a skill that tells the agent how to use it.",
+  "author": {
+    "name": "Orkosi",
+    "url": "https://orkosi.com"
+  },
+  "homepage": "https://orkosi.com/docs/ai-agents",
+  "repository": "https://github.com/Orkosi/orkosi-plugin",
+  "license": "MIT",
+  "keywords": ["orkosi", "seo", "social-media", "blog", "ads", "email-marketing", "website", "web-apps", "hosting"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "orkosi": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
